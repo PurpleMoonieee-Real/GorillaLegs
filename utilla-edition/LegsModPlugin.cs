@@ -12,7 +12,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.Controls;
 
-[BepInPlugin("purplemoonieee.leg.mod.utilla", "Legs Mod", "1.0.9")]
+[BepInPlugin("purplemoonieee.leg.mod.utilla", "Legs Mod", "1.1.0")]
 [BepInDependency("org.legoandmars.gorillatag.utilla", "1.5.0")]
 public sealed class ModSidedLegArmsPlugin : BaseUnityPlugin
 {
